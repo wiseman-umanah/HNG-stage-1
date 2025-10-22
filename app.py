@@ -46,7 +46,7 @@ def add_string():
 			return jsonify(data), 422
 
 		string = string.strip()
-		
+
 		# generate hash
 		hash_value: str = generate_hash(string)
 
@@ -238,5 +238,5 @@ def get_string(string_value: str):
 	
 
 if __name__ == '__main__':
-	app.run(debug=True)
+	app.run()
 	

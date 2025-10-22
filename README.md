@@ -52,3 +52,28 @@ Runtime Storage: In-memory dictionary (LOCAL_MAPPING)
 
 Deployment Ready: Can be hosted on Railway, Render, Heroku, etc.
 
+
+##  Dependencies
+
+List of dependencies available at: [Dependecies](https://github.com/wiseman-umanah/HNG-stage-1/blob/master/requirements.txt)
+
+### How to install
+
+Run
+
+```bash
+	git clone https://github.com/wiseman-umanah/HNG-stage-1.git
+	cd HNG-stage-1
+	python3 -m venv .venv
+	source .venv/bin/activate
+	pip3 install -r requirements.txt
+```
+
+### Run project locally
+
+```bash
+	python3 -m app
+```
+
+for deployment run, `gunicorn app:app`
+
